@@ -264,5 +264,4 @@ func SetupRouter(cfg config.Config) *gin.Engine {
 
 	return router
 
-	return router
 }
